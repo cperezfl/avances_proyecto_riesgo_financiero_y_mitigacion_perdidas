@@ -1,0 +1,7 @@
+{
+    "nombre_activo": "D\u00f3lar Observado (API Directa sin bcchapi)",
+    "horizonte_temporal_dias": 365,
+    "mu_deriva_anual": 0.00029512500024566956,
+    "sigma_volatilidad_anual": 0.1317806317341975,
+    "precio_inicial_S0": 710.95
+}
